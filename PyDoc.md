@@ -12,4 +12,4 @@ Gdy moduł jest zarejestrowany jako aplikacja w systemie operacyjnym:
 pydoc -w MojaKlasa pydoc -w MojModul/MojaKlasa
 
 
-##Wynik
+## Wynik
